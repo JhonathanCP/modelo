@@ -1,0 +1,119 @@
+1. Comprensión del Negocio (Business Understanding)
+Este es el primer paso y es crucial para definir los objetivos y los requisitos del proyecto en términos de negocio. Se debe entender el problema que se busca resolver y cómo el modelo de datos y las predicciones generadas ayudarán al negocio.
+
+Actividades clave:
+
+Definir el objetivo del proyecto.
+
+Establecer los objetivos de predicción y cómo se evaluarán los resultados.
+
+Convertir las preguntas comerciales en objetivos de análisis de datos.
+
+Identificar los recursos disponibles para el proyecto.
+
+Ejemplo en tu caso:
+
+Objetivo del proyecto: Predecir el nivel de hábito financiero y la propensión al ahorro de los individuos en Lima Metropolitana.
+
+Pregunta de negocio: ¿Cómo podemos clasificar a las personas según su hábito financiero y su propensión a ahorrar para personalizar recomendaciones de ahorro?
+
+2. Comprensión de los Datos (Data Understanding)
+En esta fase se recopilan los datos, se exploran y se analizan para obtener una comprensión profunda del conjunto de datos. Esto implica revisar las fuentes de datos disponibles, explorar los datos para detectar patrones y problemas, y preparar los datos para los siguientes pasos.
+
+Actividades clave:
+
+Recolección de datos iniciales.
+
+Descripción y exploración de los datos.
+
+Detección de problemas de calidad de datos.
+
+Identificación de patrones o irregularidades en los datos.
+
+Generación de hipótesis sobre los datos.
+
+Ejemplo en tu caso:
+
+Análisis de las variables: Revisar las variables disponibles como edad, nivel de educación, porcentaje de ahorro, nivel de endeudamiento, etc.
+
+Evaluar la calidad de los datos: Asegurarse de que no haya datos faltantes o inconsistencias en las respuestas de la encuesta.
+
+Generación de nuevas variables: Definir las variables objetivo de "Nivel de Hábito Financiero" y "Propensión al Ahorro" según los criterios establecidos.
+
+3. Preparación de los Datos (Data Preparation)
+Este paso involucra la transformación de los datos crudos en un formato adecuado para el modelado. Esto puede implicar la limpieza de datos, la selección de características relevantes, la normalización de valores, el tratamiento de datos faltantes, y la creación de variables adicionales.
+
+Actividades clave:
+
+Selección de los datos relevantes para el análisis.
+
+Limpieza de los datos (manejo de datos faltantes, outliers, etc.).
+
+Transformación de variables.
+
+Integración de datos de diferentes fuentes si es necesario.
+
+Ejemplo en tu caso:
+
+Limpieza de datos: Verificar que todas las respuestas de la encuesta sean válidas y estén completas.
+
+Transformación de datos: Generar las variables objetivo basadas en los criterios previamente definidos (Nivel de Hábito Financiero y Propensión al Ahorro).
+
+Escalado de datos: Si es necesario, normalizar algunas variables, como el porcentaje de ahorro o los ingresos, para el modelo.
+
+4. Modelado (Modeling)
+En este paso se seleccionan y aplican algoritmos de modelado adecuados para la predicción. Dependiendo del tipo de problema (clasificación, regresión, etc.), se pueden utilizar diferentes enfoques de Machine Learning.
+
+Actividades clave:
+
+Selección de algoritmos apropiados.
+
+Entrenamiento del modelo con los datos.
+
+Ajuste de parámetros (tuning) para mejorar el rendimiento del modelo.
+
+Validación cruzada y evaluación de modelos.
+
+Ejemplo en tu caso:
+
+Selección de modelo: Usar un algoritmo de clasificación supervisado como Random Forest, Support Vector Machine (SVM) o Logistic Regression para predecir el Nivel de Hábito Financiero y la Propensión al Ahorro.
+
+Entrenamiento: Entrenar los modelos con los datos de entrenamiento que incluyen las características y las variables objetivo.
+
+Evaluación: Evaluar el rendimiento del modelo utilizando métricas como precisión, recall, F1-score y AUC para la clasificación.
+
+5. Evaluación (Evaluation)
+Una vez que el modelo ha sido entrenado, se evalúa su rendimiento en el conjunto de datos de prueba. Este paso es crucial para asegurarse de que el modelo está resolviendo el problema de negocio de manera efectiva. Si el rendimiento no es satisfactorio, se puede regresar a pasos anteriores para mejorar el modelo.
+
+Actividades clave:
+
+Evaluar el modelo usando los datos de prueba.
+
+Comparar el rendimiento del modelo con los objetivos comerciales.
+
+Realizar pruebas adicionales para validar los resultados.
+
+Ajustar el modelo si es necesario.
+
+Ejemplo en tu caso:
+
+Evaluación del modelo: Validar el modelo de clasificación con datos que no se usaron para el entrenamiento.
+
+Métricas de evaluación: Calcular precisión, recall, F1-score, AUC y otros parámetros para evaluar qué tan bien el modelo clasifica los hábitos financieros y la propensión al ahorro.
+
+6. Despliegue (Deployment)
+El último paso implica la implementación del modelo en un entorno de producción donde pueda ser utilizado para tomar decisiones en tiempo real o analizar nuevos datos. Dependiendo del proyecto, esto puede incluir la creación de una interfaz de usuario, la automatización del modelo o la entrega de resultados a los interesados.
+
+Actividades clave:
+
+Implementación del modelo en un entorno de producción.
+
+Creación de informes o dashboards para visualizar los resultados.
+
+Monitoreo del modelo y mantenimiento continuo.
+
+Ejemplo en tu caso:
+
+Despliegue del modelo: Implementar el modelo en un sistema web donde los usuarios puedan ingresar datos personales y recibir recomendaciones basadas en su nivel de hábito financiero y propensión al ahorro.
+
+Monitoreo y mantenimiento: Monitorear el rendimiento del modelo y actualizarlo si es necesario, por ejemplo, si los hábitos financieros de los usuarios cambian con el tiempo.
